@@ -34,5 +34,134 @@ class CalculatorTest extends TestCase
         // Assert (Controleren)
         $this->assertEquals(8, $result, "5 + 3 moet 8 zijn");
     }
+    public function testAddTwonNegativeNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->add(-5, -3);
+        
+        // Assert (Controleren)
+        $this->assertEquals(-8, $result, "-5 + -3 moet 8 zijn");
+    }
+    public function testAddTwoPositiveNumbers2()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->add(10, 5);
+        
+        // Assert (Controleren)
+        $this->assertEquals(15, $result, "10 + 5 moet 15 zijn");
+    }
+
+
+
+        public function testSubtractTwoPositiveNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->subtract(5, 3);
+        
+        // Assert (Controleren)
+        $this->assertEquals(2, $result, "5 - 3 moet 2 zijn");
+    }
+        public function testSubtractTwoNegativeNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->subtract(-5, -3);
+        
+        // Assert (Controleren)
+        $this->assertEquals(-2, $result, "-5 - -3 moet -2 zijn");
+    }
+        public function testSubtractTwoPositiveNumbers2()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->subtract(10, 5);
+        
+        // Assert (Controleren)
+        $this->assertEquals(5, $result, "10 - 5 moet 5 zijn");
+    }
+
+
+
+        public function testMultiplyTwoPositiveNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->multiply(5, 3);
+        
+        // Assert (Controleren)
+        $this->assertEquals(15, $result, "5 * 3 moet 15 zijn");
+    }
+        public function testMultiplyTwoNegativeNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->multiply(-5, -3);
+        
+        // Assert (Controleren)
+        $this->assertEquals(15, $result, "-5 * -3 moet 15 zijn");
+    }
+        public function testMultiplyTwoPositiveNumbers2()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->multiply(10, 5);
+        
+        // Assert (Controleren)
+        $this->assertEquals(50, $result, "10 * 5 moet 50 zijn");
+    }
+
+
     
+        public function testDivideTwoPositiveNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->divide(10, 5);
+        
+        // Assert (Controleren)
+        $this->assertEquals(2, $result, "10 / 5 moet 2 zijn");
+    }
+        public function testDivideTwoNegativeNumbers()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->divide(-10, -5);
+        
+        // Assert (Controleren)
+        $this->assertEquals(2, $result, "-10 / -5 moet 2 zijn");
+    }
+        public function testDivideTwoPositiveNumbers2()
+    {
+        // Arrange (Voorbereiden)
+        $calculator = new Calculator();
+        
+        // Act (Uitvoeren)
+        $result = $calculator->divide(15, 3);
+        
+        // Assert (Controleren)
+        $this->assertEquals(5, $result, "15 / 3 moet 5 zijn");
+    }
 }
