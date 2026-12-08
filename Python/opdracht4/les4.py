@@ -2,24 +2,25 @@ class Student:
   def __init__(self, naam, leeftijd):
     self.naam = naam
     self.leeftijd = leeftijd
-  def is_volwassen(self):
-    if self.leeftijd > 18:
-      return True
-    else:
-      return False
+  def begroet(self):
+    print(f"Hallo, ik ben {self.naam}!")
 
-s1 = Student("Ali", 19)
-s2 = Student("Sara", 20)
-s3 = Student("Jan", 17)
-
-studenten = [s1, s2, s3]
-
-for student in studenten:
-  print(student.naam, student.leeftijd, student.is_volwassen())
+studenten = [
+  Student("Ali", 19),
+  Student("Sara", 20),
+  Student("Jan", 17),
+]
+for s in studenten:
+  s.begroet()
 
 count = 0
 for student in studenten:
-  if student.is_volwassen():
+  if student.leeftijd >= 18:
     count += 1
-
 print(count)
+
+total = 0
+for s in studenten:
+  total += s.leeftijd
+gem = total / len(studenten)
+print(gem)
