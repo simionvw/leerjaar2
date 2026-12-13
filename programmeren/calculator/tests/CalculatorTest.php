@@ -164,4 +164,45 @@ class CalculatorTest extends TestCase
         // Assert (Controleren)
         $this->assertEquals(5, $result, "15 / 3 moet 5 zijn");
     }
+
+        public function testAddRejectsTextInput()
+        {
+            $calculator = new Calculator();
+
+            $this->expectException(\InvalidArgumentException::class);
+            $calculator->add("test", 3);
+        }
+
+        public function testSubtractRejectsTextInput()
+        {
+            $calculator = new Calculator();
+
+            $this->expectException(\InvalidArgumentException::class);
+            $calculator->subtract(3, "test");
+        }
+
+        public function testMultiplyRejectsInvalidInput()
+        {
+            $calculator = new Calculator();
+
+            $this->expectException(\InvalidArgumentException::class);
+            $calculator->multiply([], 3);
+        }
+
+        public function testDivideRejectsTextInput()
+        {
+            $calculator = new Calculator();
+
+            $this->expectException(\InvalidArgumentException::class);
+            $calculator->divide(10, "test");
+        }
+
+        public function testDivideByZeroThrowsException()
+        {
+            $calculator = new Calculator();
+
+            $this->expectException(\InvalidArgumentException::class);
+            $this->expectExceptionMessage("Delen door nul is niet mogelijk!");
+            $calculator->divide(10, 0);
+        }
 }
